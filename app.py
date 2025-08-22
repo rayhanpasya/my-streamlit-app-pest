@@ -52,7 +52,7 @@ if uploaded_file is not None:
     predicted_class = class_names[int(np.argmax(prediction))]
 
     if confidence >= threshold:
-        st.success(f"🔍 **Prediksi:** {predicted_class}")
+        st.success(f"🔍 {predicted_class}")
         st.info(f"📈 Tingkat keyakinan: {confidence:.2%}")
     else:
         st.warning("Model tidak yakin dengan prediksi. Coba gambar lain atau periksa kualitas gambar.")
